@@ -1,0 +1,16 @@
+[package]
+name = "proqh-ui"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "Proqh"
+path = "src/main.rs"
+
+[build-dependencies]
+winresource = "0.1"
+
+[dependencies]
+proqh-core = { path = "../proqh-core" }
+gpui = "0.2.2"
+anyhow.workspace = true
