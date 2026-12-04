@@ -2,7 +2,7 @@
   <img src="assets/icon.svg" width="96" height="96" alt="Proqh" />
 </p>
 
-# Proqh
+<h1 align="center">Proqh</h1>
 
 Rust + GPUI 的程序自动化工作台：把 exe 或快捷方式拖进画布 → 生成节点 → 拉线决定先后 → 点开始依次执行。支持开机自启。
 
